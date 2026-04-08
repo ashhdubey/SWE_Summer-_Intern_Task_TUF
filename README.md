@@ -7,13 +7,8 @@ This project transforms a static wall calendar concept into a fully interactive,
 ---
 
 ## 🚀 Live Demo
-> Add your deployed link here (Vercel / Netlify)
 
-## 🎥 Video Demonstration
-> Add your Loom / YouTube walkthrough link here
 
-## 💻 Source Code
-> Add your GitHub repository link here
 
 ---
 
